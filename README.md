@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Mukesh Vislavath 👋
 
-<!--
-**mukeshvislavath/mukeshvislavath** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring AI/ML Engineer
 
-Here are some ideas to get you started:
+I’m a Computer Science graduate focused on building a strong foundation in **Python, SQL, Data Analysis, and Machine Learning**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning by building practical projects and understanding how machine learning solutions work from data preprocessing to model deployment.
+
+## Currently Focused On
+
+* Python
+* SQL
+* Machine Learning
+* Scikit-learn
+* Data Analysis
+* Building practical ML projects
+
+## Projects
+
+### Customer Churn Prediction
+
+End-to-end machine learning project using Scikit-learn to predict customer churn, including data preprocessing, feature encoding, model evaluation, and a reusable ML pipeline.
+
+### Sales & Customer Analytics
+
+Data analytics project using Python, SQL, data visualization, and machine learning to explore sales and customer-related insights.
+
+## Tech Stack
+
+**Languages:** Python, SQL
+
+**Data & ML:** Pandas, NumPy, Scikit-learn
+
+**Tools:** Git, GitHub, VS Code, Jupyter Notebook
+
+## Currently Learning
+
+I’m currently strengthening my Machine Learning skills through hands-on projects and gradually moving toward **Deep Learning and PyTorch**.
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/mukeshvislavath/)
