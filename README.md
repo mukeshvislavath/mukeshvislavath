@@ -1,41 +1,47 @@
 # Hi, I'm Mukesh Vislavath 👋
 
-### Aspiring AI/ML Engineer
+### SAP Certified Back-End Developer – ABAP Cloud | SAP ABAP | SQL | Python
 
-I’m a Computer Science graduate focused on building a strong foundation in **Python, SQL, Data Analysis, and Machine Learning**.
+I’m a Computer Science graduate and SAP Certified Back-End Developer – ABAP Cloud, interested in SAP development, backend programming, and building practical software solutions.
 
-I enjoy learning by building practical projects and understanding how machine learning solutions work from data preprocessing to model deployment.
+I enjoy learning by building projects and strengthening my skills in SAP ABAP, Object-Oriented Programming, SQL, and Python.
 
-## Currently Focused On
+## Skills
 
-* Python
+* SAP ABAP
+* ABAP Objects (OOP)
+* ABAP RESTful Application Programming Model (RAP)
+* Core Data Services (CDS)
 * SQL
-* Machine Learning
-* Scikit-learn
-* Data Analysis
-* Building practical ML projects
+* Python
+* Pandas, NumPy, Scikit-learn
 
 ## Projects
 
-### Customer Churn Prediction
+### Employee Record Management System – SAP ABAP
 
-End-to-end machine learning project using Scikit-learn to predict customer churn, including data preprocessing, feature encoding, model evaluation, and a reusable ML pipeline.
+An ABAP source-code project demonstrating employee record management using ABAP structures, internal tables, Object-Oriented Programming, and CRUD operations.
 
-### Sales & Customer Analytics
+**Concepts:** ABAP Reports, Classes, Methods, Internal Tables, CRUD Operations.
 
-Data analytics project using Python, SQL, data visualization, and machine learning to explore sales and customer-related insights.
+[View Project on GitHub](https://github.com/mukeshvislavath/Employee-Record-Management-System)
 
 ## Tech Stack
 
-**Languages:** Python, SQL
+**Languages:** ABAP, SQL, Python
 
-**Data & ML:** Pandas, NumPy, Scikit-learn
+**SAP Technologies:** SAP ABAP, ABAP Objects, RAP, CDS
 
-**Tools:** Git, GitHub, VS Code, Jupyter Notebook
+**Libraries:** Pandas, NumPy, Scikit-learn
 
-## Currently Learning
+**Tools:** Eclipse ADT, SAP GUI, Git, GitHub, Jupyter Notebook
 
-I’m currently strengthening my Machine Learning skills through hands-on projects and gradually moving toward **Deep Learning and PyTorch**.
+## Currently Focused On
+
+* Strengthening SAP ABAP development skills
+* Practising RAP and CDS concepts
+* Building practical backend projects
+* Improving SQL and Python skills
 
 ## Connect With Me
 
